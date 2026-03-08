@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* Chrome, Safari, Edge */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(24%) sepia(84%) saturate(1250%) hue-rotate(202deg) brightness(97%) contrast(102%);
+}
